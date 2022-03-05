@@ -1,6 +1,6 @@
 # 1. New account creation, log in, log out, sign up, and guest/demo login
 - Users can sign up, log in, and log out
-- Users can use a demo log in to try out the site.
+- Users can use a demo log in to test the features of the site.
 - Users cannot use certain features without logging in first
 - Logged in users are directed to the list of all the businesses
 - Logged out users are directed to the splash page
