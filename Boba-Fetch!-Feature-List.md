@@ -14,6 +14,13 @@
 - Logged in users can edit a business that they own
 - Logged in users can delete a business that they own
 # 
+# 4. Reviews
+- All users can read reviews about businesses
+- Logged in users can post a review on a business that they do not own
+- Logged in users can delete their reviews
+# 
+
+
 
 
 
