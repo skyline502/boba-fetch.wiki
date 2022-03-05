@@ -1,1 +1,20 @@
-Boba Fetch! Feature List:
+# 1. New account creation, log in, log out, sign up, and guest/demo login
+- Users can sign up, log in, and log out
+- Users can use a demo log in to try out the site.
+- Users cannot use certain features without logging in first
+- Logged in users are directed to the list of all the businesses
+- Logged out users are directed to the splash page
+#
+# 2. Hosting on Heroku
+- Site is hosted on Heroku at: [Boba Fetch App!](https://boba-fetch-app.herokuapp.com/)
+#
+# 3. Businesses
+- Users can browse all the businesses on the site
+- Logged in users can add a business
+- Logged in users can edit a business that they own
+- Logged in users can delete a business that they own
+# 
+
+
+
+ 
