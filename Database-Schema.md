@@ -1,1 +1,1 @@
-![Database Schema](https://github.com/skyline502/boba-fetch/blob/main/database-schema-boba-fetch.png)
+![Database Schema](https://github.com/skyline502/boba-fetch/blob/main/boba-fetch-dbdiagram.png)
