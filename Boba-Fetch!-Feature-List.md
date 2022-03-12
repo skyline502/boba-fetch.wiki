@@ -16,9 +16,16 @@
 # 
 # 4. Reviews
 - All users can read reviews about businesses
-- Logged in users can post a review on a business that they do not own
+- Logged in users can post a review on a business that they do not own and give a rating for the business from 1 - 5
 - Logged in users can delete their reviews
 # 
+# 5. Search
+- All users can search for businesses by business name using the search bar on the /businesses page
+#
+# 6. Images
+- All users can view images for each shop by clicking on the image button on the selected shop
+- Logged in users can add images to each shop
+- Logged in users can delete their own images
 
 
 
